@@ -7,17 +7,17 @@ local Workspace = game:GetService("Workspace")
 local ReplicatedStorage = game:GetService("ReplicatedStorage")
 
 local Window = WindUI:CreateWindow({
-    Folder = "Ringta Scripts",
-    Title = "RINGTA SCRIPTS",
+    Folder = "Speed Scripts",
+    Title = "SPEED SCRIPTS",
     Icon = "star",
-    Author = "RINGTA and BUBLIK6241",
+    Author = "SPEED",
     Theme = "Dark",
     Size = UDim2.fromOffset(500, 350),
     HasOutline = true,
 })
 
 Window:EditOpenButton({
-    Title = "Open RINGTA SCRIPTS",
+    Title = "Open SPEED SCRIPTS",
     Icon = "pointer",
     CornerRadius = UDim.new(0, 6),
     StrokeThickness = 2,
